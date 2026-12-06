@@ -1,6 +1,6 @@
 cask "nocturne" do
   version "1.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "ecca1976196ca9c71f95633304175a9ed17b2d2ea80a1273f5c376b70e6d9f2e"
 
   url "https://github.com/bcollard/nocturne/releases/download/v#{version}/Nocturne-#{version}.zip"
   name "Nocturne"
